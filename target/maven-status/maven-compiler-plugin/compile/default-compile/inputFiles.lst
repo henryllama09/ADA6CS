@@ -1,0 +1,17 @@
+c:\Users\Usuario\Desktop\ADA6CS\src\main\java\libreria\puntoventa\dominio\TipoMovimiento.java
+c:\Users\Usuario\Desktop\ADA6CS\src\main\java\libreria\puntoventa\repositorio\MovimientoInventarioRepositorio.java
+c:\Users\Usuario\Desktop\ADA6CS\src\main\java\libreria\puntoventa\excepciones\VentaSinProductosException.java
+c:\Users\Usuario\Desktop\ADA6CS\src\main\java\libreria\puntoventa\dominio\DetalleVenta.java
+c:\Users\Usuario\Desktop\ADA6CS\src\main\java\libreria\puntoventa\excepciones\VentaYaCanceladaException.java
+c:\Users\Usuario\Desktop\ADA6CS\src\main\java\libreria\puntoventa\repositorio\ProductoRepositorio.java
+c:\Users\Usuario\Desktop\ADA6CS\src\main\java\libreria\puntoventa\servicio\VentaServicio.java
+c:\Users\Usuario\Desktop\ADA6CS\src\main\java\libreria\puntoventa\dominio\MovimientoInventario.java
+c:\Users\Usuario\Desktop\ADA6CS\src\main\java\libreria\puntoventa\repositorio\VentaRepositorio.java
+c:\Users\Usuario\Desktop\ADA6CS\src\main\java\libreria\puntoventa\dominio\Venta.java
+c:\Users\Usuario\Desktop\ADA6CS\src\main\java\libreria\puntoventa\excepciones\ProductoInactivoException.java
+c:\Users\Usuario\Desktop\ADA6CS\src\main\java\libreria\puntoventa\excepciones\StockInsuficienteException.java
+c:\Users\Usuario\Desktop\ADA6CS\src\main\java\libreria\puntoventa\PuntoVentaApplication.java
+c:\Users\Usuario\Desktop\ADA6CS\src\main\java\libreria\puntoventa\excepciones\ProductoNoEncontradoException.java
+c:\Users\Usuario\Desktop\ADA6CS\src\main\java\libreria\puntoventa\dominio\Producto.java
+c:\Users\Usuario\Desktop\ADA6CS\src\main\java\libreria\puntoventa\dominio\EstadoVenta.java
+c:\Users\Usuario\Desktop\ADA6CS\src\main\java\libreria\puntoventa\excepciones\VentaNoEncontradaException.java
