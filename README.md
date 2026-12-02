@@ -27,7 +27,6 @@ Abre la terminal integrada de VS Code (puedes usar el comando Ctrl + ñ o ir al 
 
 Asegúrate de estar en la carpeta correcta y escribe este comando para arrancar:
 
-bash
 mvn spring-boot:run
 ¡Listo! Aparecera un montón de texto en la terminal. La parte importante será cuando aparezca un mensaje que dice Started PuntoVentaApplication y Tomcat started on port 8080, significa que el programa ya está corriendo.
 
